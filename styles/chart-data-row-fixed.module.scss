@@ -1,0 +1,231 @@
+@import 'variables';
+
+.row {
+  border-top: 1px solid $color-snuff;
+  display: flex;
+  flex-direction: row;
+  position: relative;
+
+  &::before {
+    background-color: $color-athens-gray;
+    border-radius: 13px 0 0 13px;
+    content: '';
+    height: 26px;
+    left: 34px;
+    overflow: hidden;
+    position: absolute;
+    top: 10px;
+    width: calc(100% - 34px);
+  }
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+    &:nth-child(1n+1) .row .column-first__dropdown-toggle {
+      background-color: #465DDC;
+    }
+
+    &:nth-child(2n+1) .row .column-first__dropdown-toggle {
+      background-color: #46BADC;
+    }
+
+    &:nth-child(3n+1) .row .column-first__dropdown-toggle {
+      background-color: #AC46DC;
+    }
+
+    &:nth-child(4n+1) .row .column-first__dropdown-toggle {
+      background-color: #7EDC46;
+    }
+
+    &:nth-child(5n+1) .row .column-first__dropdown-toggle {
+      background-color: #DC4646;
+    }
+
+    &:nth-child(6n+1) .row .column-first__dropdown-toggle {
+      background-color: #46DC94;
+    }
+
+    &:nth-child(7n+1) .row .column-first__dropdown-toggle {
+      background-color: #4662DC;
+    }
+
+    &:nth-child(8n+1) .row .column-first__dropdown-toggle {
+      background-color: #D746DC;
+    }
+
+    &:nth-child(9n+1) .row .column-first__dropdown-toggle {
+      background-color: #9BC332;
+    }
+  }
+}
+
+.column {
+  padding: 9px 5px;
+  position: relative;
+  width: 120px;
+  z-index: 1;
+
+  &:not(:first-of-type) {
+    border-left: 1px solid $color-snuff;
+    color: $color-mine-shaft;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 22px;
+    overflow-x: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &--first {
+    padding-left: 34px;
+    position: relative;
+    width: 279px;
+  }
+
+  &-first {
+    &__dropdown-toggle {
+      align-items: center;
+      appearance: none;
+      background-color: transparent;
+      border: none;
+      border-radius: 50%;
+      color: $color-white;
+      display: inline-flex;
+      height: 22px;
+      justify-content: center;
+      padding: 0;
+      width: 22px;
+
+      & > svg {
+        width: 7px;
+      }
+    }
+
+    &__modal-toggle {
+      align-items: center;
+      appearance: none;
+      background-color: transparent;
+      border: none;
+      column-gap: 5px;
+      display: inline-flex;
+      justify-content: flex-start;
+      padding: 0;
+      width: calc(100% - 32px);
+
+      & > svg {
+        width: 11px;
+      }
+
+      & > span {
+        color: $color-mine-shaft;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 22px;
+        overflow: hidden;
+        padding: 0;
+        text-align: left;
+        text-overflow: ellipsis;
+        text-transform: uppercase;
+        white-space: nowrap;
+        width: calc(100% - 16px);
+      }
+    }
+  }
+
+  &__wrapper {
+    align-items: center;
+    column-gap: 10px;
+    display: flex;
+    padding: 3px 0 0 2px;
+  }
+}
+
+.child-row {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+}
+
+.child-column {
+  &:not(:first-of-type) {
+    border-left: 1px solid $color-snuff;
+    color: $color-mine-shaft;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+    overflow: hidden;
+    padding: 11px 5px;
+    position: relative;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 120px;
+  }
+
+  &--first {
+    padding-left: 105px;
+    width: 279px;
+
+    &::before {
+      border-radius: 4px;
+      color: $color-mine-shaft;
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 400;
+      left: 82px;
+      line-height: 22px;
+      position: absolute;
+      text-align: center;
+      top: 11px;
+      user-select: none;
+      width: 22px;
+    }
+
+    &::after {
+      background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 32 47" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M2 0V42H24.126C24.5701 40.2748 26.1362 39 28 39C30.2091 39 32 40.7909 32 43C32 45.2091 30.2091 47 28 47C26.1362 47 24.5701 45.7252 24.126 44H2H0V42V0H2ZM28 45C26.8954 45 26 44.1046 26 43C26 41.8954 26.8954 41 28 41C29.1046 41 30 41.8954 30 43C30 44.1046 29.1046 45 28 45Z" fill="%23465DDC" /></svg>');
+      background-size: 32px 47px;
+      content: '';
+      height: 47px;
+      left: 46px;
+      position: absolute;
+      top: -21px;
+      width: 32px;
+    }
+
+    & > span {
+      color: rgba($color-mine-shaft, 0.5);
+      display: block;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 22px;
+      overflow: hidden;
+      padding: 11px 5px;
+      position: relative;
+      text-align: left;
+      text-overflow: ellipsis;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+  }
+
+  &--mediakop::before {
+    background-color: #BFFF00;
+    content: 'M';
+  }
+
+  &--production::before {
+    background-color: #FFA500;
+    content: 'P';
+  }
+
+  &__wrapper {
+    align-items: center;
+    column-gap: 10px;
+    display: flex;
+    padding: 1px 0 0 2px;
+  }
+}

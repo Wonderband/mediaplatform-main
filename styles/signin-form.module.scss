@@ -1,0 +1,140 @@
+@import 'variables';
+
+.wrapper {
+  background: $color-white;
+  border-radius: 10px;
+  display: inline-flex;
+  overflow: hidden;
+  position: relative;
+}
+
+.left {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  row-gap: 16px;
+  width: 665px;
+
+  &__headline {
+    color: $color-white;
+    font-size: 54px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 1.1;
+    position: relative;
+    width: 316px;
+
+    &::before {
+      background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 17 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.5 12L0 0V24L16.5 12Z" fill="white" /></svg>');
+      background-repeat: no-repeat;
+      background-size: 17px 24px;
+      content: '';
+      height: 24px;
+      left: -34px;
+      position: absolute;
+      top: 17px;
+      width: 17px;
+    }
+  }
+
+  &__subtitle {
+    color: $color-white;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    position: relative;
+    width: 316px;
+  }
+}
+
+.right {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 70px 110px 150px;
+  width: 665px;
+
+  &__logo {
+    color: $color-black;
+    display: inline-flex;
+    justify-content: flex-end;
+    margin-bottom: 50px;
+    width: 100%;
+  }
+
+  &__headline {
+    color: $color-mine-shaft;
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    margin-bottom: 14px;
+  }
+
+  &__subtitle {
+    color: $color-mine-shaft;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 35px;
+  }
+}
+
+.form {
+  display: block;
+  position: relative;
+  width: 445px;
+}
+
+.label {
+  color: $color-mine-shaft;
+  display: block;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.input {
+  appearance: none;
+  background: $color-whisper;
+  border: 1px solid $color-whisper;
+  border-radius: 8px;
+  color: $color-mine-shaft;
+  display: block;
+  margin-bottom: 14px;
+  padding: 14px 20px;
+  width: 100%;
+
+  &::placeholder {
+    color: rgba($color-mine-shaft, 0.7);
+  }
+
+  &:active, &:focus {
+    background: $color-white;
+    border: 1px solid rgba($color-cornflower-blue, 0.5);
+  }
+}
+
+.button {
+  appearance: none;
+  background: $color-cornflower-blue;
+  border: none;
+  border-radius: 8px;
+  color: $color-white;
+  display: block;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.5;
+  padding: 14px 0;
+  text-align: center;
+  width: 100%;
+}

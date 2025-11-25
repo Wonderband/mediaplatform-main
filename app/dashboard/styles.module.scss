@@ -1,0 +1,23 @@
+@import '@/styles/variables';
+
+.container {
+  position: relative;
+}
+
+.chart {
+  padding: 24px;
+  position: relative;
+}
+
+.footer {
+  color: $color-mine-shaft;
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  line-height: 1.2;
+  margin: 0;
+  opacity: 0.3;
+  padding-bottom: 20px;
+  text-align: center;
+}

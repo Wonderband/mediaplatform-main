@@ -1,0 +1,139 @@
+@import 'variables';
+
+.container {
+  display: flex;
+}
+
+.left {
+  border-right: 3px solid $color-snuff;
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.right {
+  flex: 1 0 0;
+  max-width: 100%;
+  overflow-x: scroll;
+  width: 100%;
+
+  &__wrapper {
+    display: flex;
+    flex-direction: column;
+    white-space: nowrap;
+    width: 1200px;
+  }
+
+  &__column {
+    border-left: 1px solid $color-snuff;
+    display: inline-block;
+    height: 43px;
+    width: 100px;
+  }
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+
+  &__column {
+    border-left: 1px solid $color-snuff;
+    color: rgba($color-mine-shaft, 0.5);
+    display: block;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 22px;
+    overflow: hidden;
+    padding: 11px 5px;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    width: 120px;
+
+    &--first {
+      border-left: none;
+      width: 279px;
+    }
+  }
+}
+
+.row-right {
+  border-top: 1px solid $color-snuff;
+  display: flex;
+  flex-direction: row;
+  position: relative;
+
+  &::before {
+    background-color: $color-athens-gray;
+    border-radius: 0;
+    content: '';
+    height: 26px;
+    left: 0;
+    overflow: hidden;
+    position: absolute;
+    top: 10px;
+    width: 100%;
+  }
+}
+
+.progress {
+  background-color: $color-mischka;
+  border-radius: 9px;
+  height: 18px;
+  min-width: 20px;
+  position: absolute;
+  top: 13px;
+
+  &--unfinished-left {
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+  }
+
+  &--unfinished-right {
+    border-bottom-right-radius: 0;
+    border-top-right-radius: 0;
+  }
+
+  &--facebook {
+    background-color: #3B5998;
+  }
+
+  &--facebook-instagram {
+    background-color: #3B5998;
+  }
+
+  &--google {
+    background-color: #EF4A4A;
+  }
+
+  &--google-ads {
+    background-color: #EF4A4A;
+  }
+
+  &--twitter {
+    background-color: #55ACEE;
+  }
+
+  &--microsoft {
+    background-color: #F65314;
+  }
+
+  &--instagram {
+    background-color: #F09433;
+  }
+
+  &--yahoo {
+    background-color: #7B0099;
+  }
+
+  &--linkedin {
+    background-color: #0A66C2;
+  }
+
+  &--display-programmatic {
+    background-color: #6D6670;
+  }
+
+  &--ovriga-fasta-mediekop {
+    background-color: #332F34;
+  }
+}

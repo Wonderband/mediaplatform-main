@@ -1,0 +1,67 @@
+@import 'variables';
+
+.container {
+  background-color: $color-white-lilac;
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 34px;
+}
+
+.left {
+  column-gap: 8px;
+  display: flex;
+}
+
+.right {
+  align-items: center;
+  display: flex;
+}
+
+.image {
+  border-radius: 8px;
+  height: 66px;
+  overflow: hidden;
+  position: relative;
+
+  & > img {
+    display: block;
+    max-height: 100%;
+  }
+}
+
+.body {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  row-gap: 4px;
+
+  &__title {
+    color: $color-blue-violet;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  &__name {
+    color: $color-mine-shaft;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    text-transform: uppercase;
+  }
+
+  &__email, &__phone {
+    color: $color-mine-shaft;
+    font-size: 12px;
+    line-height: 1;
+
+    & > a {
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+}

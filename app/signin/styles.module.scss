@@ -1,0 +1,9 @@
+@import '@/styles/variables';
+
+.container {
+  align-items: center;
+  background: $color-bunting;
+  display: flex;
+  height: 100%;
+  justify-content: center;
+}

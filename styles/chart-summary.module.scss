@@ -1,0 +1,31 @@
+@import 'variables';
+
+.container {
+  background-color: $color-quartz;
+  border-right: 1px solid $color-snuff;
+  display: flex;
+  flex-direction: column;
+  height: 109px;
+  justify-content: flex-start;
+  left: 0;
+  padding: 20px 10px 0 34px;
+  position: absolute;
+  row-gap: 6px;
+  top: 0;
+  width: 280px;
+  z-index: 2;
+}
+
+.column {
+  align-items: center;
+  column-gap: 8px;
+  display: flex;
+  font-size: 14px;
+  font-weight: normal;
+  justify-content: space-between;
+  line-height: 1;
+
+  & > b {
+    display: inline-block;
+  }
+}
